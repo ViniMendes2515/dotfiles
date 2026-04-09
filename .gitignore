@@ -1,0 +1,15 @@
+# Local secrets
+.env
+*.secret
+
+# pywal cache (generated, not stored)
+config/wal/cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+*.swo
