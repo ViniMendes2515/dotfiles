@@ -1,0 +1,3 @@
+Icon theme:   Qogir
+GTK theme:    Materia
+Cursor theme: Bibata-Modern-Classic

@@ -1,0 +1,121 @@
+@import url('../../.cache/wal/colors-waybar.css');
+
+* {
+    font-size: 15px;
+    font-family: "CodeNewRoman Nerd Font Propo";
+}
+
+window#waybar { all: unset; }
+
+.modules-left,
+.modules-center,
+.modules-right {
+    padding: 7px;
+    border-radius: 10px;
+    background: alpha(@background, .6);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, .6);
+    border: 1px solid alpha(@color9, .4);
+}
+.modules-left   { margin: 10 0 5 10; }
+.modules-center { margin: 10 0 5 0; }
+.modules-right  { margin: 10 10 5 0; }
+
+tooltip {
+    background: @background;
+    color: @color7;
+}
+
+/* Módulos com padding/cor padrão */
+#clock,
+#network,
+#mpris,
+#disk,
+#actions,
+#custom-weather,
+#custom-notification,
+#custom-player,
+#custom-paru,
+#cpu,
+#memory,
+#custom-colorpicker,
+#custom-arch,
+#temperature {
+    padding: 0px 10px;
+    color: @color7;
+    transition: all .3s ease;
+}
+
+#custom-weather{
+    color: @color9;
+}
+
+#custom-weather{
+    color: @color9;
+}
+
+/* Hover highlight */
+#clock:hover,
+#custom-notification:hover,
+#bluetooth:hover,
+#network:hover,
+#battery:hover,
+#cpu:hover,
+#memory:hover,
+#temperature:hover {
+    color: @color9;
+}
+
+/* Tray */
+#tray,
+#tray menu *,
+#tray menu separator {
+    padding: 0px 10px;
+    transition: all .3s ease;
+}
+
+/* Workspaces */
+#workspaces { padding: 0px 5px; }
+
+#workspaces button {
+    all: unset;
+    padding: 0px 5px;
+    color: alpha(@color9, .4);
+    transition: all .2s ease;
+}
+
+#workspaces button:nth-child(even),
+#workspaces button.empty:nth-child(even) {
+    color: alpha(@color7, .4);
+}
+
+#workspaces button.empty {
+    color: alpha(@color9, .4);
+    border: none;
+    text-shadow: 0px 0px 1.5px rgba(0, 0, 0, .2);
+}
+
+#workspaces button.active,
+#workspaces button.empty.active {
+    color: @color9;
+    border: none;
+    text-shadow: 0px 0px 2px rgba(0, 0, 0, .5);
+}
+
+#workspaces button:hover,
+#workspaces button.empty:hover {
+    color: rgba(0, 0, 0, 0);
+    border: none;
+    text-shadow: 0px 0px 1.5px rgba(0, 0, 0, .5);
+    transition: all 1s ease;
+}
+
+#custom-endpoint {
+    color: transparent;
+    text-shadow: 0px 0px 1.5px rgba(0, 0, 0, 1);
+}
+
+#custom-arch {
+    padding: 0px 10px;
+    color: @color9;
+    font-size: 18px;
+}
