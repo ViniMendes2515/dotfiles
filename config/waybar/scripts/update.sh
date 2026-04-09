@@ -3,9 +3,9 @@ LOCK="/tmp/paru-update.lock"
 
 ICON="${WAYBAR_UPDATE_ICON:-software-update-available}"
 
-UPDATE_ICON="${WAYBAR_UPDATE_ICON:-/home/vini/.config/waybar/assets/mariodetetive.png}"
-STOP_ICON="${WAYBAR_STOP_ICON:-/home/vini/.config/waybar/assets/marioStop2.png}"
-SUCCESS_ICON="${WAYBAR_SUCCESS_ICON:-/home/vini/.config/waybar/assets/MarioOk2.png}"
+UPDATE_ICON="${WAYBAR_UPDATE_ICON:-$HOME/.config/waybar/assets/mariodetetive.png}"
+STOP_ICON="${WAYBAR_STOP_ICON:-$HOME/.config/waybar/assets/marioStop2.png}"
+SUCCESS_ICON="${WAYBAR_SUCCESS_ICON:-$HOME/.config/waybar/assets/MarioOk2.png}"
 
 [ ! -f "$SUCCESS_ICON" ] && SUCCESS_ICON="$ICON"
 [ ! -f "$STOP_ICON" ]    && STOP_ICON="$UPDATE_ICON"

@@ -103,6 +103,10 @@ copy_configs() {
         info "  ~/.config/starship.toml"
     fi
 
+    # Fix any residual hardcoded paths left from the original author's machine
+    info "Patching hardcoded paths to match current user..."
+    grep -rl "/home/vini" "$CONFIG_DEST" 2>/dev/null \
+        | xargs -r sed -i "s|/home/vini|$HOME|g"
     success "Configs applied."
 }
 
