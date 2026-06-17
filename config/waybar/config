@@ -1,12 +1,13 @@
 [
     {
-        "output": "DP-2",
+        "output": "DP-1",
         "layer": "top",
         "position": "top",
         "reload_style_on_change": true,
         "modules-left": [
             "custom/weather",
             "custom/paru",
+            "custom/clean",
             "mpris"
         ],
         "modules-center": [
@@ -112,6 +113,12 @@
             "exec-if": "exit 0",
             "on-click": "bash ~/.config/waybar/scripts/update.sh &",
             "signal": 8,
+            "tooltip": false
+        },
+        "custom/clean": {
+            "format": "󰃢",
+            "signal": 9,
+            "on-click": "bash ~/.config/waybar/scripts/cleanup-storage.sh &",
             "tooltip": false
         },
         "disk": {

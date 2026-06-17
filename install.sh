@@ -21,17 +21,22 @@ SCRIPTS_DEST="$HOME/.local/bin"
 WALLPAPERS_SRC="$DOTFILES_DIR/wallpapers"
 WALLPAPERS_DEST="$HOME/Wallpapers"
 
-# ── AUR Helper Detection ──────────────────────────────────────────────────────
+# ── AUR Helper Detection / Bootstrap ─────────────────────────────────────────
 detect_aur_helper() {
     if command -v paru &>/dev/null; then
         AUR_HELPER="paru"
     elif command -v yay &>/dev/null; then
         AUR_HELPER="yay"
     else
-        error "No AUR helper found. Install paru or yay first:"
-        error "  paru → https://github.com/Morganamilo/paru"
-        error "  yay  → https://github.com/Jguer/yay"
-        exit 1
+        warn "No AUR helper found. Installing paru..."
+        sudo pacman -S --needed base-devel git
+        local tmp
+        tmp=$(mktemp -d)
+        git clone https://aur.archlinux.org/paru.git "$tmp/paru"
+        (cd "$tmp/paru" && makepkg -si --noconfirm)
+        rm -rf "$tmp"
+        AUR_HELPER="paru"
+        success "paru installed."
     fi
     info "Using AUR helper: ${BOLD}$AUR_HELPER${RESET}"
 }

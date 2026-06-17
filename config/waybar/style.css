@@ -35,6 +35,7 @@ tooltip {
 #custom-notification,
 #custom-player,
 #custom-paru,
+#custom-clean,
 #cpu,
 #memory,
 #custom-colorpicker,
@@ -56,6 +57,7 @@ tooltip {
 /* Hover highlight */
 #clock:hover,
 #custom-notification:hover,
+#custom-clean:hover,
 #bluetooth:hover,
 #network:hover,
 #battery:hover,

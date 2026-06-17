@@ -2,7 +2,7 @@
 
 WALLPAPER_DIR="$HOME/Wallpapers"
 PORTRAIT_DIR="$HOME/Wallpapers/portrait"
-PRIMARY="DP-2"
+PRIMARY="DP-1"
 SECONDARY="HDMI-A-1"
 
 wofi_pick() {

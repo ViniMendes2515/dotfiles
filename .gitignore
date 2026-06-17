@@ -5,6 +5,9 @@
 # pywal cache (generated, not stored)
 config/wal/cache/
 
+# Backups
+*.bak
+
 # OS
 .DS_Store
 Thumbs.db
